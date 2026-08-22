@@ -1,0 +1,330 @@
+{
+  "meta": {
+    "name": "stleminds",
+    "tagline": "An observatory for questions that keep you up at night.",
+    "categories": ["Astronomy", "Biology", "Physics", "Chemistry", "Earth", "Mathematics", "Mind"]
+  },
+  "questions": [
+    {
+      "id": "q-001",
+      "question": "Why is the sky blue during the day but orange at sunset?",
+      "category": "Physics",
+      "answer": "Sunlight scatters off air molecules. Short blue wavelengths scatter most easily, so the daytime sky is the blue light that never reached your eyes directly. At sunset, light travels through far more atmosphere, and the blue is scattered away entirely, leaving the longer reds and oranges.",
+      "explanation": "This is Rayleigh scattering. The amount of scattering is inversely proportional to the fourth power of the wavelength, meaning blue (short) light is scattered about ten times more than red (long) light. At the horizon near dawn or dusk, the path through the atmosphere is longest, so almost all the blue is dispersed sideways and away, and only the warm tail of the spectrum reaches you.",
+      "tags": ["light", "atmosphere", "color", "scattering"]
+    },
+    {
+      "id": "q-002",
+      "question": "How do trees lift water a hundred meters into the air?",
+      "category": "Biology",
+      "answer": "Water evaporates from tiny pores in the leaves, and each departing molecule pulls the next one up behind it through microscopic tubes. It is a continuous chain held together by the cohesion of water.",
+      "explanation": "This is the cohesion-tension theory. Transpiration creates negative pressure (tension) in the xylem, the water-conducting tissue of plants. Because water molecules are strongly cohesive, they behave like a rope being pulled from the top. The tension can reach tens of atmospheres of negative pressure, one of the few places in nature where water is stretched rather than compressed.",
+      "tags": ["plants", "water", "evaporation", "xylem"]
+    },
+    {
+      "id": "q-003",
+      "question": "What actually is a black hole, and where does everything go?",
+      "category": "Astronomy",
+      "answer": "A black hole is a region where matter has been compressed so densely that not even light moves fast enough to escape it. Everything that crosses its boundary keeps falling inward.",
+      "explanation": "The edge is the event horizon, named for the fact that no signal from beyond it can ever reach an outside observer. General relativity predicts that inside, all paths curve toward the center, so there is no trajectory outward. According to current theory, matter ends at a singularity of infinite density, though a complete quantum description of what happens there is still an open problem.",
+      "tags": ["relativity", "gravity", "space", "singularity"]
+    },
+    {
+      "id": "q-004",
+      "question": "Why does ice float when almost everything else shrinks when it freezes?",
+      "category": "Chemistry",
+      "answer": "Water molecules arrange themselves into a rigid lattice with empty space inside it when they freeze. The lattice takes up more room than the jumbled liquid, so solid water is less dense than liquid water.",
+      "explanation": "In liquid water, hydrogen bonds constantly break and reform, letting molecules pack closely. In ice, each molecule bonds to four neighbors in a hexagonal crystal that holds extra room. This anomaly is why lakes freeze top-down and why a pipe bursts when water freezes inside it. Without it, oceans would freeze solid from the bottom up.",
+      "tags": ["water", "density", "crystals", "hydrogen bonds"]
+    },
+    {
+      "id": "q-005",
+      "question": "How do migratory birds know where to go without maps?",
+      "category": "Biology",
+      "answer": "Birds combine several compasses at once: the Earth's magnetic field, the position of the sun and stars, landmarks, and even smells. Different species weight different senses.",
+      "explanation": "Many birds sense magnetism through cryptochrome proteins in their retinas, which may let them literally see field lines. They also build mental maps from stars learned as nestlings, and calibrate the sun's position with an internal clock. Homing pigeons can even return home blindfolded by magnetism alone, a sense we do not possess.",
+      "tags": ["navigation", "magnetism", "birds", "instinct"]
+    },
+    {
+      "id": "q-006",
+      "question": "What is time, and does it really flow?",
+      "category": "Physics",
+      "answer": "Time is what separates two events that happen at the same place. Physically, it behaves more like a dimension than a river; the flowing sensation may be something our brains produce, not a property of the universe.",
+      "explanation": "Einstein treated time as a fourth coordinate fused with space into spacetime. The equations are time-symmetric and do not pick out a preferred direction, yet we remember the past and not the future. This arrow is usually attributed to entropy: the universe started in a highly ordered state, and disorder increases, giving time an orientation we experience as flow.",
+      "tags": ["spacetime", "entropy", "relativity", "philosophy"]
+    },
+    {
+      "id": "q-007",
+      "question": "Why does the moon change shape through the month?",
+      "category": "Astronomy",
+      "answer": "The moon is always half lit by the sun, but as it orbits Earth, we see different fractions of that lit half. The shape we call a phase is the part of the sunlit side visible from here.",
+      "explanation": "When the moon sits between Earth and the sun, its dark side faces us, giving a new moon. Two weeks later it is on the opposite side and fully lit, a full moon. In between, we see crescents and gibbous shapes as the angle changes. A total cycle takes about 29.5 days, which is where the word month comes from.",
+      "tags": ["moon", "orbit", "phases", "light"]
+    },
+    {
+      "id": "q-008",
+      "question": "How can a small seed contain an entire tree?",
+      "category": "Biology",
+      "answer": "A seed stores a tiny embryo, a packed lunch of stored food, and a complete set of genetic instructions. Given water and warmth, the instructions unfold into roots, trunk, and leaves.",
+      "explanation": "The embryo already has the first root and first shoot formed, waiting. The DNA in each of its cells encodes proteins that, switched on in sequence, build every tissue. An oak acorn carries the full plan for a tree that may live a thousand years and produce a million of its own acorns, all compressed into something the size of a marble.",
+      "tags": ["genes", "plants", "embryology", "growth"]
+    },
+    {
+      "id": "q-009",
+      "question": "Why does salt melt ice on the road?",
+      "category": "Chemistry",
+      "answer": "Dissolved salt lowers the temperature at which water freezes. With salt on the surface, the ice melts even though the air is below zero, because the salty water around it cannot refreeze as easily.",
+      "explanation": "Freezing point depression is a colligative property: any dissolved substance disrupts the ability of water molecules to form a solid crystal. The more salt, the lower the freezing point, down to about -21°C for the salt used on roads. That is why salt stops working during a deep freeze.",
+      "tags": ["solutions", "ice", "roads", "freezing"]
+    },
+    {
+      "id": "q-010",
+      "question": "What causes the seasons?",
+      "category": "Earth",
+      "answer": "Earth's axis is tilted, so as it orbits the sun, each hemisphere leans toward or away from the sunlight. Summer happens on the side leaning in; winter on the side leaning out.",
+      "explanation": "The tilt is about 23.5 degrees. When the northern half leans toward the sun, sunlight hits it more directly and the days are longer, so it warms. Six months later the same half tilts away and cools. Earth's orbit is only slightly elliptical, so distance from the sun matters far less than the angle of the light.",
+      "tags": ["climate", "orbit", "sunlight", "tilt"]
+    },
+    {
+      "id": "q-011",
+      "question": "How does the brain store a memory?",
+      "category": "Mind",
+      "answer": "Memories are not stored in one place but written as patterns of strength between neurons. When you learn something, certain connections strengthen, and the same pattern can later be replayed.",
+      "explanation": "This is synaptic plasticity. Repeated signaling increases the number of receptors at a synapse, making future signals easier. A recalled memory reactivates a subset of the original network. The hippocampus helps stabilize new memories, which is why damage to it blocks the formation of new ones while leaving old ones intact.",
+      "tags": ["neurons", "memory", "synapses", "brain"]
+    },
+    {
+      "id": "q-012",
+      "question": "Why is the ocean salty but most lakes are not?",
+      "category": "Earth",
+      "answer": "Rivers dissolve minerals from rock and carry them to the sea. Water evaporates off the ocean surface, leaving the salts behind, and the cycle repeats for millions of years, concentrating the salt.",
+      "explanation": "Lakes receive the same mineral input but most also drain out, so salts do not accumulate. The ocean has no outlet, so everything washed in stays. Sodium and chloride dominate because they dissolve easily and are abundant in Earth's crust. The sea has been roughly this salty for hundreds of millions of years.",
+      "tags": ["ocean", "salt", "erosion", "geochemistry"]
+    },
+    {
+      "id": "q-013",
+      "question": "What makes a rainbow, and why is it always an arc?",
+      "category": "Physics",
+      "answer": "Sunlight enters a round raindrop, bends, reflects off the inside back, and bends again on the way out. Each color bends a different amount, so they separate. The arc is the set of drops positioned to send a particular color to your eye.",
+      "explanation": "Each droplet sends one color in your direction depending on its angle from the sun. The drops that send red are about 42 degrees from the line opposite the sun, violet about 40 degrees. Together they trace a circle. From an airplane you can sometimes see the full circle because the ground no longer blocks the lower half.",
+      "tags": ["light", "rain", "optics", "refraction"]
+    },
+    {
+      "id": "q-014",
+      "question": "How can light be both a wave and a particle?",
+      "category": "Physics",
+      "answer": "Light behaves like a spread-out wave when it travels, and like a concentrated packet when it is absorbed. Both descriptions are correct; neither alone tells the whole story.",
+      "explanation": "Interference and diffraction show wave behavior; the photoelectric effect and single-photon detectors show particle behavior. Quantum electrodynamics resolves the tension by describing light as excitations of an underlying field, where 'wave' and 'particle' are two useful approximations of one stranger reality.",
+      "tags": ["quantum", "light", "duality", "physics"]
+    },
+    {
+      "id": "q-015",
+      "question": "Why do we get older, and is aging programmed?",
+      "category": "Biology",
+      "answer": "Cells accumulate damage over time: DNA errors, broken proteins, and worn-out mitochondria. The body repairs much of it, but not all, and the leftover wear eventually shows.",
+      "explanation": "There is no single aging gene. Instead, maintenance systems were shaped by evolution to last long enough to reproduce, not forever. Telomere shortening, oxidative damage, and the build-up of senescent cells all contribute. Some animals barely age, suggesting the process is tunable rather than unavoidable.",
+      "tags": ["aging", "cells", "DNA", "evolution"]
+    },
+    {
+      "id": "q-016",
+      "question": "What is fire, really?",
+      "category": "Chemistry",
+      "answer": "Fire is a rapid chemical reaction between a fuel and oxygen that releases heat and light. The flame itself is mostly hot gas and glowing soot particles rising from the reaction.",
+      "explanation": "Combustion breaks apart fuel molecules and recombines their atoms with oxygen, releasing energy as the new bonds form. The visible flame is hot gas emitting light across a spectrum that depends on temperature: blue for the hottest, then yellow, orange, and red as it cools upward.",
+      "tags": ["fire", "combustion", "heat", "reaction"]
+    },
+    {
+      "id": "q-017",
+      "question": "How do vaccines teach the body to fight a disease?",
+      "category": "Biology",
+      "answer": "A vaccine shows the immune system a harmless piece of a pathogen, or a weakened version of it. The body builds a defense and remembers, so a future encounter is neutralized before it spreads.",
+      "explanation": "Immune cells called B and T lymphocytes recognize shapes. After meeting a harmless look-alike, some become memory cells that persist for years or decades. On a real infection, these cells multiply rapidly and clear the invader before symptoms develop. Most vaccines also produce antibodies that circulate and bind the pathogen on contact.",
+      "tags": ["immunity", "medicine", "vaccine", "cells"]
+    },
+    {
+      "id": "q-018",
+      "question": "Why does time slow down near a black hole?",
+      "category": "Astronomy",
+      "answer": "Gravity bends time. The stronger the gravitational field, the slower a clock ticks compared with one far away. Near a black hole the field is so strong that time nearly stands still.",
+      "explanation": "In general relativity, gravity is the curvature of spacetime. A clock deep in a gravitational well follows a longer path through spacetime, so it ticks less often relative to a distant observer. This is not an illusion; GPS satellites must correct for it to keep time accurate, and the effect has been measured with clocks just a meter apart in height.",
+      "tags": ["relativity", "time", "gravity", "spacetime"]
+    },
+    {
+      "id": "q-019",
+      "question": "What is the deepest point on Earth, and what lives there?",
+      "category": "Earth",
+      "answer": "The Mariana Trench in the western Pacific, about 11 kilometers below the surface. Pressure there is over a thousand times atmospheric, yet life thrives, including amphipods, sea cucumbers, and microbes.",
+      "explanation": "The deepest spot, Challenger Deep, would fit Mount Everest with room to spare. Organisms survive by tolerating pressure with flexible membranes and unusual proteins. Some rely on chemical energy from hydrothermal vents rather than sunlight, hinting at how life might exist on other worlds without a sun.",
+      "tags": ["ocean", "deep sea", "extremophiles", "geology"]
+    },
+    {
+      "id": "q-020",
+      "question": "How does a mirror reflect light without absorbing it?",
+      "category": "Physics",
+      "answer": "A mirror's metal surface contains free electrons that vibrate in response to incoming light and instantly re-emit it at the same frequency, sending it back out as a reflection.",
+      "explanation": "When light hits a conductor, its electric field accelerates electrons. Those electrons reradiate the wave, in phase, mostly back the way it came. A perfect mirror would reflect everything; real mirrors absorb a few percent, which is why your reflection is slightly dimmer than you.",
+      "tags": ["light", "mirrors", "electrons", "reflection"]
+    },
+    {
+      "id": "q-021",
+      "question": "Why are most animals symmetrical?",
+      "category": "Biology",
+      "answer": "Symmetry is cheap to build and easy to control. A body plan that repeats on both sides lets a single genetic program govern many structures, and balanced motion is simpler when left matches right.",
+      "explanation": "Bilateral symmetry evolved early in animals and stuck because it works for forward-moving creatures: pairs of limbs, eyes, and ears give balanced perception and locomotion. Some animals break the rule; flounders start symmetrical and then twist as they grow, and many snails are asymmetrical.",
+      "tags": ["evolution", "symmetry", "body plan", "development"]
+    },
+    {
+      "id": "q-022",
+      "question": "How does GPS know where I am?",
+      "category": "Mathematics",
+      "answer": "Your phone listens for signals from several satellites and measures how long each took to arrive. From those timings it computes its distance to each satellite, and the intersection of those distances is your position.",
+      "explanation": "Each satellite broadcasts its position and a precise time stamp. Light travels about 30 centimeters per nanosecond, so timing must be extraordinarily accurate, which is why the satellites carry atomic clocks. Four satellites are enough to fix latitude, longitude, altitude, and receiver clock error. Relativistic corrections are needed, or positions drift kilometers per day.",
+      "tags": ["navigation", "satellites", "geometry", "time"]
+    },
+    {
+      "id": "q-023",
+      "question": "What is a prime number, and why do they matter?",
+      "category": "Mathematics",
+      "answer": "A prime is a whole number greater than one that cannot be divided evenly by anything except one and itself. They are the atoms of arithmetic: every other number is built by multiplying primes together.",
+      "explanation": "The fundamental theorem of arithmetic says every integer has a unique prime factorization. Primes appear scattered, with no simple formula for the next one, yet they underlie modern encryption. The difficulty of factoring large products of two primes is what keeps online banking secure.",
+      "tags": ["numbers", "primes", "encryption", "arithmetic"]
+    },
+    {
+      "id": "q-024",
+      "question": "Why do volcanoes erupt?",
+      "category": "Earth",
+      "answer": "Molten rock deep underground is hot and full of dissolved gas. As it rises, the pressure drops, the gas expands, and eventually the foam bursts through the crust above.",
+      "explanation": "Magma forms where the mantle melts, often at plate boundaries or hot spots. As it ascends, dissolved water and carbon dioxide come out of solution and form bubbles, much like opening a soda. The expanding gas drives the explosion; some eruptions are gentle oozing, others violent, depending on how sticky and gas-rich the magma is.",
+      "tags": ["geology", "magma", "eruption", "pressure"]
+    },
+    {
+      "id": "q-025",
+      "question": "How can a gecko walk on the ceiling?",
+      "category": "Biology",
+      "answer": "A gecko's feet are covered in millions of microscopic hairs that get so close to the surface that weak attractions between molecules hold the foot in place. The grip releases instantly when the hairs are angled away.",
+      "explanation": "Each hair, a few hundred nanometers across, exploits van der Waals forces, the same subtle attraction between any two close surfaces. A single hair is weak, but billions together can hold the animal's weight. The trick is geometry: peeling the hairs off at an angle breaks the contact cleanly, which is why a gecko can detach a foot in a fraction of a second.",
+      "tags": ["adhesion", "gecko", "forces", "biomimicry"]
+    },
+    {
+      "id": "q-026",
+      "question": "What is quantum entanglement, and is it really spooky?",
+      "category": "Physics",
+      "answer": "Two particles can be linked such that measuring one instantly tells you something about the other, no matter how far apart they are. The link is real, but it cannot be used to send a message faster than light.",
+      "explanation": "Entangled particles share a single quantum state, so measuring one fixes properties of both. Einstein called it 'spooky action at a distance' and doubted it, but experiments since the 1980s confirm it. The no-communication theorem shows that because the outcome of each measurement is random, entanglement cannot transmit information, only correlation.",
+      "tags": ["quantum", "entanglement", "nonlocality", "information"]
+    },
+    {
+      "id": "q-027",
+      "question": "Why does sound travel faster in water than in air?",
+      "category": "Physics",
+      "answer": "Sound is a wave of compressions in a medium. In water the molecules are packed tightly, so a push travels from one to the next almost instantly, whereas in air they must first move to meet their neighbors.",
+      "explanation": "The speed of sound depends on how quickly a disturbance propagates through a material, which is set by its stiffness and density. Water is far stiffer than air, so despite being denser, sound moves about four times faster in it. This is why whales can communicate over long distances, and why sound ranges are so different above and below the surface.",
+      "tags": ["sound", "waves", "water", "medium"]
+    },
+    {
+      "id": "q-028",
+      "question": "How does the body know it is hungry?",
+      "category": "Mind",
+      "answer": "A emptied stomach releases a hormone that tells the brain to eat, and falling blood sugar reinforces the signal. The brain integrates these into the feeling we call hunger.",
+      "explanation": "Ghrelin, produced mainly in the stomach, rises before meals and falls after. It acts on the hypothalamus, the brain region that regulates appetite. Other signals, like leptin from fat tissue and insulin responding to glucose, fine tune the drive. Hunger is a balanced feedback loop, not a simple gauge of emptiness.",
+      "tags": ["hormones", "appetite", "brain", "metabolism"]
+    },
+    {
+      "id": "q-029",
+      "question": "Why does the sun look yellow but photographs show it white?",
+      "id-extra": "q-029",
+      "category": "Astronomy",
+      "answer": "The sun emits all colors of light, which together look white. Our atmosphere scatters away some of the blue, leaving the remaining light slightly yellowed to our eyes.",
+      "explanation": "In space the sun is nearly white, with a color temperature close to 5800 kelvin. From the ground, scattered blue light is removed from the direct beam, so the sun appears warmer. Cameras, especially those that auto-white-balance, often correct for this and render it white again, revealing the sun's true color.",
+      "tags": ["sun", "color", "atmosphere", "photography"]
+    },
+    {
+      "id": "q-030",
+      "question": "What is the universe made of, mostly?",
+      "category": "Astronomy",
+      "answer": "Mostly things we cannot see. Ordinary matter, the kind that makes stars, planets, and us, is about five percent of the total. The rest is dark matter and dark energy, which we infer from their effects but have never detected directly.",
+      "explanation": "Galaxies spin too fast to be held together by their visible mass alone, suggesting unseen dark matter. The universe's expansion is accelerating, attributed to dark energy. Together they make up roughly 95 percent of the cosmos. What they actually are remains one of the deepest open questions in physics.",
+      "tags": ["cosmology", "dark matter", "dark energy", "universe"]
+    },
+    {
+      "id": "q-031",
+      "question": "How do plants make food from sunlight?",
+      "category": "Biology",
+      "answer": "Leaves capture sunlight and use its energy to split water and combine the hydrogen with carbon dioxide from the air, producing sugars. The oxygen left over is released as a byproduct.",
+      "explanation": "Chlorophyll absorbs light, mostly red and blue, and passes the energy to reaction centers that split water into electrons, protons, and oxygen. The electrons and protons, along with carbon dioxide, are assembled into glucose through the Calvin cycle. Photosynthesis is the original source of nearly all the carbon and energy in food chains, including ours.",
+      "tags": ["photosynthesis", "plants", "sunlight", "energy"]
+    },
+    {
+      "id": "q-032",
+      "question": "Why does lightning fork instead of traveling in a straight line?",
+      "category": "Physics",
+      "answer": "Lightning is a plasma channel finding the path of least resistance through air. As it moves, it branches wherever a slightly easier route appears, so the bolt forks and splits as it seeks the ground.",
+      "explanation": "A leader of ionized air advances in steps, each one tens of meters, and at each step it can branch. The branches themselves can branch, producing the tree-like shape. The whole discharge happens in milliseconds, far too fast to follow with the eye, which is why lightning appears as a frozen jagged structure rather than a moving object.",
+      "tags": ["lightning", "plasma", "electricity", "weather"]
+    },
+    {
+      "id": "q-033",
+      "question": "What makes a material a superconductor?",
+      "category": "Physics",
+      "answer": "Below a certain temperature, some materials let electrons travel with zero resistance. Pairs of electrons coordinate their motion in a way that lets them slip past the atomic vibrations that normally cause resistance.",
+      "explanation": "In conventional superconductors, electrons form Cooper pairs that move as a collective quantum state, immune to the scattering that creates resistance. The temperature below which this happens is critical. High-temperature superconductors, discovered in the 1980s, work above the boiling point of liquid nitrogen, and the search for room-temperature versions is one of the great open problems in materials science.",
+      "tags": ["superconductivity", "materials", "quantum", "resistance"]
+    },
+    {
+      "id": "q-034",
+      "question": "How do glaciers move, and why do they sometimes surge?",
+      "category": "Earth",
+      "answer": "Ice under enough pressure behaves like a very slow fluid. It deforms under its own weight and creeps downhill, sliding on a thin layer of meltwater at its base.",
+      "explanation": "Glacial ice is a non-Newtonian solid that flows when stress is high enough. Most motion happens by basal sliding, where meltwater reduces friction. Some glaciers periodically surge, advancing many times their usual speed for months, possibly due to trapped meltwater or changes at the bed. Their motion sculpts valleys and carries rocks for hundreds of kilometers.",
+      "tags": ["glaciers", "ice", "geology", "climate"]
+    },
+    {
+      "id": "q-035",
+      "question": "Why does music sound good to us?",
+      "category": "Mind",
+      "answer": "Music plays with patterns and surprises. The brain rewards us for predicting what comes next and for being gently wrong, which is why a familiar melody is comforting and an unexpected chord is thrilling.",
+      "explanation": "Reward circuits release dopamine when predictions are fulfilled or elegantly violated. Repetition creates expectations; tension and release give a sense of resolution. Cultures differ in scales and rhythm, but the underlying mechanism, balancing predictability and surprise, seems to be universal, which is why music can feel meaningful even without words.",
+      "tags": ["music", "brain", "reward", "psychology"]
+    },
+    {
+      "id": "q-036",
+      "question": "What is infinity, and are there different sizes of it?",
+      "category": "Mathematics",
+      "answer": "Infinity is not a number but a concept of endlessness. Some infinities are genuinely larger than others; the infinity of all whole numbers is smaller than the infinity of all decimals.",
+      "explanation": "Georg Cantor showed that the set of real numbers cannot be paired one-to-one with the natural numbers, so their infinities differ in size. He called these countable and uncountable infinities. The discovery was controversial but is now foundational, and it raises questions about whether there are infinities in between, a problem that turns out to be unanswerable within standard mathematics.",
+      "tags": ["infinity", "sets", "Cantor", "foundations"]
+    },
+    {
+      "id": "q-037",
+      "question": "How can a spider make silk stronger than steel?",
+      "category": "Biology",
+      "answer": "Spider silk is made of protein chains folded into tiny crystals. The combination of stretchy amorphous regions and rigid crystals gives it enormous toughness, absorbing energy that would snap a steel wire of the same weight.",
+      "explanation": "Dragline silk combines tensile strength comparable to steel with elasticity several times greater. The proteins self-assemble as the silk is spun, aligning into beta-sheet crystals within a softer matrix. Spiders tailor the recipe for different uses, from orb webs to egg sacs, and engineers have spent decades trying to mimic it synthetically with limited success.",
+      "tags": ["silk", "spiders", "materials", "proteins"]
+    },
+    {
+      "id": "q-038",
+      "question": "What is entropy, and why does it only increase?",
+      "category": "Physics",
+      "answer": "Entropy measures the number of ways a system can be arranged while looking the same from outside. There are vastly more disordered arrangements than ordered ones, so systems drift toward the more likely disordered states.",
+      "explanation": "The second law of thermodynamics states that total entropy of an isolated system does not decrease, because disorder is statistically overwhelming. A broken cup does not reassemble because the single ordered state is one among countless disordered ones. The arrow of time and the heat death of the universe both follow from this statistical tendency.",
+      "tags": ["thermodynamics", "entropy", "disorder", "time"]
+    },
+    {
+      "id": "q-039",
+      "question": "Why does cutting onions make us cry?",
+      "category": "Chemistry",
+      "answer": "Onions store sulfur compounds in separate compartments. Slicing breaks cell walls and lets the compounds mix, producing a volatile gas that reaches the eyes and turns into a mild acid on the wet surface.",
+      "explanation": "The reaction forms syn-propanethial-S-oxide, a gas that diffuses through the air. On reaching the eye's moisture it forms sulfuric acid in tiny amounts, irritating nerves and triggering tear production. Chilling the onion slows the reaction, which is the basis for the folk remedy of refrigerating onions before chopping.",
+      "tags": ["chemistry", "onions", "gas", "eyes"]
+    },
+    {
+      "id": "q-040",
+      "question": "How do tides work, and why are there two a day?",
+      "category": "Earth",
+      "answer": "The moon's gravity pulls the ocean toward it, raising a bulge of water on the near side. A second bulge forms on the opposite side because the Earth itself is pulled away from that water, leaving it behind as a high tide.",
+      "explanation": "Earth rotates through these two bulges each day, giving most coasts two highs and two lows. The sun also raises tides, smaller than the moon's. When sun and moon align, at new and full moon, their effects add and tides are largest. The timing shifts about an hour each day as the moon orbits, which is why tides do not come at the same time daily.",
+      "tags": ["tides", "moon", "gravity", "ocean"]
+    }
+  ]
+}
